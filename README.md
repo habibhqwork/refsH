@@ -55,7 +55,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1             # install
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Uninstall  # remove only what the installer added
 ```
 
-No `jq` needed. Works in Windows PowerShell 5.1 and PowerShell 7, shows the same segments (network and VPN from your adapters, free space of the system drive), and uses the same options in `%USERPROFILE%\.claude\status-enhancer\config.ps1` (see `files/config.example.ps1`). Install the **MesloLGS NF** font and select it in Windows Terminal (Settings, Profiles, Defaults, Appearance). `-WithRefs` adds the optional `refs` shortcut. **The Windows port is new and has not been tested on a real Windows PC yet**; please report issues.
+No `jq` needed. Works in Windows PowerShell 5.1 and PowerShell 7, shows the same segments (network and VPN from your adapters, free space of the system drive), and uses the same options in `%USERPROFILE%\.claude\status-enhancer\config.ps1` (see `files/config.example.ps1`). Install the **MesloLGS NF** font and select it in Terminal, the default Windows 11 app (Settings, Profiles, Defaults, Appearance, Font face). `-WithRefs` adds the optional `refs` shortcut. **The Windows port is new and has not been tested on a real Windows PC yet**; please report issues.
 
 ### Safe by design
 
