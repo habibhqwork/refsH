@@ -45,6 +45,18 @@ cd refsH
 
 Needs `jq` (the installer can install it with Homebrew). Set your terminal font to **MesloLGS NF** for the arrows and icons, then restart Claude Code.
 
+### Install (Windows, PowerShell)
+
+```powershell
+git clone https://github.com/habibhqwork/refsH.git
+cd refsH
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -DryRun     # preview, changes nothing
+powershell -ExecutionPolicy Bypass -File .\install.ps1             # install
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -Uninstall  # remove only what the installer added
+```
+
+No `jq` needed. Works in Windows PowerShell 5.1 and PowerShell 7, shows the same segments (network and VPN from your adapters, free space of the system drive), and uses the same options in `%USERPROFILE%\.claude\status-enhancer\config.ps1` (see `files/config.example.ps1`). Install the **MesloLGS NF** font and select it in Windows Terminal (Settings, Profiles, Defaults, Appearance). `-WithRefs` adds the optional `refs` shortcut. **The Windows port is new and has not been tested on a real Windows PC yet**; please report issues.
+
 ### Safe by design
 
 - Our files live in their own folder, `~/.claude/status-enhancer/`.
@@ -96,7 +108,7 @@ Tested so far:
 
 ## Requirements and limits
 
-macOS and zsh. The status script uses macOS tools (`route`, `scutil`, `df`, `date -r`), so Linux needs small edits.
+macOS with zsh, or Windows with PowerShell (see above). The macOS script uses macOS tools (`route`, `scutil`, `df`, `date -r`), so Linux needs small edits.
 
 ## License
 
